@@ -529,6 +529,9 @@ The research on factor timing (trying to invest in the factor that will outperfo
 **AQR Capital Insights** — Free research papers from the world's largest quant firm:
 [aqr.com/Insights](https://www.aqr.com/Insights)
 
+**13F Insight** — Track institutional ownership changes from SEC 13F filings. Useful for observing how quant funds (AQR, Renaissance, D.E. Shaw) adjust factor exposures each quarter — a real-world validation layer for theoretical factor models:
+[13finsight.com](https://13finsight.com)
+
 **SSRN Financial Economics** — Pre-publication academic papers:
 [ssrn.com/en/index.cfm/finance/](https://ssrn.com/en/index.cfm/finance/)
 
